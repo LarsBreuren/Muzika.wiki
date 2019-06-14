@@ -1,6 +1,7 @@
 # Code editor
 De code editor is van enorm belang voor een developer. Je moet er goed mee overweg kunnen en hem kunnen tweaken naar jouw voorkeuren. Na een aantal editors getest te hebben ben ik bij VSCode terecht gekomen. Hiervoor heb ik vrijwel altijd Atom gebruikt die op een paar random vastlopers en langzaam opstarten vrij compleet was. 
 Je kan Atom tweaken zoals je wilt met vele packages. Helaas door de vastlopers ben ik op zoek gegaan naar een andere text editor, ik kreeg dit niet verholpen door een herinstallatie (ook vanilla had deze problemen bij mij). 
+
 Next up, Notepad++. Heel snel en betrouwbaar maar vrij simpel. Ik wil graag mijn code editor customizen op een manier dat ik efficienter code kan schrijven. 
 Ook heb ik gekeken naar de betaalde text editor Sublime, een onwijs mooie editor die lekker vlot werkt. Ook makkelijk om mee te beginnen. Handige packages beschikbaar maar helaas is de editor zelf betaalt. 
 
