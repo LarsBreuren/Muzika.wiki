@@ -42,7 +42,7 @@ Een hele scherpe linter die ervan uit gaat dat jouw code met 0 fouten de deur ui
 Lijkt op JSLint maar dan wel aanpasbaar, daarmee ook support voor ES6. Prima linter maar ik vind de feedback van ESLint meer straight to the point en dus duidelijk.
 
 ## ESLint 
-is de populairste linter, makkelijk aanpasbaar en support voor ES6. Kan bugs snel opsporen en duidelijk melden. Ik vind ESLint de duidelijkste feedback geven wat ik voor mijn eerste back-end project goed kan gebruiken. Wie weet bij een volgend project een andere.
+is de populairste linter, makkelijk aanpasbaar en support voor ES6. Kan bugs snel opsporen en duidelijk melden. Ik vind ESLint de duidelijkste feedback geven wat ik voor mijn eerste back-end project goed kan gebruiken. Wie weet bij een volgend project een andere. Ook heeft ESLint een enorme documentatie, in project tech zal ik ESLint niet volledig gebruiken maar het is goed er aan te wennen voor wanneer ik dit in een komend project wel ga doen.
 
 # Command prompt
 Ik heb mijn command prompt een authentieke Windows look gegeven. 
