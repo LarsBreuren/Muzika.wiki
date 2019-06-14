@@ -12,7 +12,7 @@ Ook heb ik gekeken naar de betaalde text editor Sublime, een onwijs mooie editor
 
 
 ## VSCode
-Uiteindelijk dus bij VSCode terecht gekomen. Vanaf moment 1 heeft VSCode goed gewerkt. Vanilla is al vrij uitgebreid qua features. Met de vele packages kan je VSCode inrichten zoals jij dat wilt, ik ben vaak bezig met HTML & CSS dus heb direct de addons geïnstallerd die mijn HTMl tags automatisch herkennen en afsluiten en mijn css kleuren highlighten (in de HEX kleur). Maar ik was vooral verbaasd over de snelheid en stabiliteit, dat vind ik het grootste voordeel van VSCode.
+Uiteindelijk dus bij VSCode terecht gekomen. Vanaf moment 1 heeft VSCode goed gewerkt. Vanilla is al vrij uitgebreid qua features. Met de vele packages kan je VSCode inrichten zoals jij dat wilt, ik ben vaak bezig met HTML & CSS dus heb direct de addons geïnstallerd die mijn HTML tags automatisch herkennen en afsluiten en mijn css kleuren highlighten (in de HEX kleur). Naast de addons ervaar ik de layout als erg fijn, ik gebruik VSCode sinds kort maar kan alles zonder problemen vinden. Maar ik was vooral verbaasd over de snelheid en stabiliteit, dat vind ik het grootste voordeel van VSCode. 
 
  
 
