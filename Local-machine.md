@@ -18,7 +18,7 @@ VSCode heeft enorm veel nuttige of juist leuke extensions, hier een lijstje welk
 * Code spell checker - voor de grammaticale foutjes.
 * Dutch - Code spell checker - voor de Nederlandse grammaticale foutjes.
 * Color highlight - Hele fijne addon om de kleuren te zien in je .CSS / .SCSS files.
-* ESLint - Grootste van de linters, werkt gewoon fijn en is altijd up-to-date.
+* ESLint - Uitleg waarom ESLint onderaan deze pagina
 * HTML Boilerplate - Razendsnel standaard HTML opzetten, erg fijn.
 * Power Mode - Niks nuttigs, wel een heel gaaf effect!
 * Vscode-icons - Geeft mapjes icoontjes zodat je makkelijk kan zoeken wat je nodig hebt.
@@ -27,9 +27,16 @@ Hoe ziet dat er dan uit? Nou zo :)
 ![Screenshot_1](https://user-images.githubusercontent.com/43336468/59534137-bc5b3c80-8eed-11e9-961e-3ae629d599f6.png)
 
 # Linter
+Project tech is mijn eerste echte back-end project, ik heb hiervoor nooit met NodeJS of iets server side gedaan. Een goede linter was dus van belang om de voor de hand liggende bugs/typo's eruit te vissen. Voor mijn keuze heb ik dus wat onderzoek gedaan en hieronder volgt daar de conclusie van:
 
-Als linter gebruik ik dus ESLint omdat deze flexibel in gebruik is (settings kunnen makkelijk getoggled worden) en je kan de linter uitbreiden als je dat wenst. Zelf vind ik de output van de linter ook makkelijk begrijpbaar. De linter support ook es6 javascript wat fijn is aangezien ik dit het meest gebruik. ESLint is ook een snelle linter, dit heeft ook mijn voorkeur.
+## JSLint Een hele scherpe linter die ervan uit gaat dat jouw code met 0 fouten de deur uit moet. JSLint is klaar hoe die geleverd wordt maar dat is gelijk een nadeel want dat is dan ook wat je heb, geen eigen configuration.
+
+## JSHint Lijkt op JSLint maar dan wel aanpasbaar, daarmee ook support voor ES6. Prima linter maar ik vind de feedback van ESLint meer straight to the point en dus duidelijk.
+
+## ESLint is de populairste linte, makkelijk aanpasbaar en support voor ES6. Kan bugs snel opsporen en duidelijk melden. Ik vind ESLint de duidelijkste feedback geven wat ik voor mijn eerste back-end project goed kan gebruiken. Wie weet bij een volgend project een andere.
 
 # Command prompt
 Ik heb mijn command prompt een authentieke Windows look gegeven. 
 Naast de kleuren heb ik de prompt zo ingesteld dat hij een opacity heeft waardoor je de programma's/files op de achtergrond kan zien tijdens het werken in de prompt.
+
+![Screenshot_2](https://user-images.githubusercontent.com/43336468/59534846-b6fef180-8eef-11e9-9df1-24fdfd3e2656.png)
