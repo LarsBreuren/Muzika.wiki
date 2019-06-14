@@ -29,11 +29,14 @@ Hoe ziet dat er dan uit? Nou zo :)
 # Linter
 Project tech is mijn eerste echte back-end project, ik heb hiervoor nooit met NodeJS of iets server side gedaan. Een goede linter was dus van belang om de voor de hand liggende bugs/typo's eruit te vissen. Voor mijn keuze heb ik dus wat onderzoek gedaan en hieronder volgt daar de conclusie van:
 
-## JSLint Een hele scherpe linter die ervan uit gaat dat jouw code met 0 fouten de deur uit moet. JSLint is klaar hoe die geleverd wordt maar dat is gelijk een nadeel want dat is dan ook wat je heb, geen eigen configuration.
+## JSLint 
+Een hele scherpe linter die ervan uit gaat dat jouw code met 0 fouten de deur uit moet. JSLint is klaar hoe die geleverd wordt maar dat is gelijk een nadeel want dat is dan ook wat je heb, geen eigen configuration.
 
-## JSHint Lijkt op JSLint maar dan wel aanpasbaar, daarmee ook support voor ES6. Prima linter maar ik vind de feedback van ESLint meer straight to the point en dus duidelijk.
+## JSHint 
+Lijkt op JSLint maar dan wel aanpasbaar, daarmee ook support voor ES6. Prima linter maar ik vind de feedback van ESLint meer straight to the point en dus duidelijk.
 
-## ESLint is de populairste linte, makkelijk aanpasbaar en support voor ES6. Kan bugs snel opsporen en duidelijk melden. Ik vind ESLint de duidelijkste feedback geven wat ik voor mijn eerste back-end project goed kan gebruiken. Wie weet bij een volgend project een andere.
+## ESLint 
+is de populairste linte, makkelijk aanpasbaar en support voor ES6. Kan bugs snel opsporen en duidelijk melden. Ik vind ESLint de duidelijkste feedback geven wat ik voor mijn eerste back-end project goed kan gebruiken. Wie weet bij een volgend project een andere.
 
 # Command prompt
 Ik heb mijn command prompt een authentieke Windows look gegeven. 
